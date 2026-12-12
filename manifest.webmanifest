@@ -1,0 +1,16 @@
+{
+  "name": "Ember",
+  "short_name": "Ember",
+  "description": "Rhetorik und Ausstrahlung: täglich ein kleines Stück besser.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E6DED3",
+  "theme_color": "#E6DED3",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
